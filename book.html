@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Decent To Amplitude — Book The Band</title>
+<meta name="description" content="Book Decent To Amplitude for private events, corporate events, fairs and festivals — or send a general inquiry.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #000;
+    color: #e8e2d4;
+    font-family: Georgia, 'Times New Roman', serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.1rem 1.6rem;
+    border-bottom: 1px solid rgba(201, 162, 39, 0.35);
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+  header .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    text-decoration: none;
+    color: #e8e2d4;
+  }
+  header .brand img { width: 54px; height: 54px; object-fit: contain; border-radius: 50%; background: #000; }
+  header .brand span {
+    font-size: 1.05rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+  nav { display: flex; gap: 1.6rem; }
+  nav a {
+    color: #c9a227;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+  }
+  nav a:hover { color: #ecd27a; }
+  nav a.active { color: #ecd27a; border-bottom: 1px solid #c9a227; padding-bottom: 0.2rem; }
+  main {
+    flex: 1;
+    width: min(680px, 92vw);
+    margin: 0 auto;
+    padding: 3rem 0 2.5rem;
+  }
+  h1 {
+    font-size: 1.35rem;
+    letter-spacing: 0.4em;
+    text-indent: 0.4em;
+    text-transform: uppercase;
+    color: #c9a227;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 1.4rem;
+  }
+  .intro {
+    text-align: center;
+    font-size: 1.08rem;
+    line-height: 1.7;
+    margin-bottom: 2.2rem;
+  }
+  form { display: flex; flex-direction: column; gap: 1.05rem; }
+  label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(232, 226, 212, 0.75);
+    display: block;
+    margin-bottom: 0.4rem;
+  }
+  input, select, textarea {
+    width: 100%;
+    background: #101010;
+    border: 1px solid rgba(201, 162, 39, 0.4);
+    color: #e8e2d4;
+    padding: 0.75rem 0.9rem;
+    font-size: 1rem;
+    font-family: Georgia, 'Times New Roman', serif;
+    border-radius: 2px;
+  }
+  input:focus, select:focus, textarea:focus { outline: 1px solid #c9a227; }
+  textarea { min-height: 130px; resize: vertical; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.05rem; }
+  @media (max-width: 560px) { .row { grid-template-columns: 1fr; } }
+  button {
+    margin-top: 0.6rem;
+    background: transparent;
+    color: #c9a227;
+    border: 1px solid rgba(201, 162, 39, 0.6);
+    padding: 0.9rem 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.35em;
+    text-indent: 0.35em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+  button:hover { background: rgba(201, 162, 39, 0.12); border-color: #c9a227; color: #ecd27a; }
+  .direct {
+    text-align: center;
+    margin-top: 2.2rem;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  .direct a { color: #c9a227; }
+  footer {
+    border-top: 1px solid rgba(201, 162, 39, 0.35);
+    padding: 1.6rem 1rem 2.2rem;
+    text-align: center;
+  }
+  .copyright { font-size: 0.8rem; color: rgba(232, 226, 212, 0.45); }
+</style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="home.html">
+      <img src="assets/logo-dta.png" alt="Decent To Amplitude logo">
+      <span>Decent To Amplitude</span>
+    </a>
+    <nav>
+      <a href="home.html">Bio</a>
+      <a href="book.html" class="active">Book The Band</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Book The Band</h1>
+    <p class="intro">Booking Decent To Amplitude for a private event, corporate event, fair or festival — or backing you as a singer? Send the details below and we'll get right back to you. General inquiries welcome too.</p>
+
+    <form id="bookForm">
+      <div class="row">
+        <div>
+          <label for="f-name">Your name</label>
+          <input id="f-name" type="text" required>
+        </div>
+        <div>
+          <label for="f-email">Your email</label>
+          <input id="f-email" type="email" required>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label for="f-type">Inquiry type</label>
+          <select id="f-type">
+            <option>Booking — private event</option>
+            <option>Booking — corporate event</option>
+            <option>Booking — fair / festival</option>
+            <option>Backing band for a singer</option>
+            <option>General inquiry</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-date">Event date (if known)</label>
+          <input id="f-date" type="date">
+        </div>
+      </div>
+      <div>
+        <label for="f-venue">Event location / venue &amp; city</label>
+        <input id="f-venue" type="text">
+      </div>
+      <div>
+        <label for="f-msg">Tell us about your event</label>
+        <textarea id="f-msg" required></textarea>
+      </div>
+      <button type="submit">Send Inquiry</button>
+    </form>
+
+    <p class="direct">Prefer email? Write to us at<br>
+      <a href="mailto:canalesmusicmanagementgroup@gmail.com">canalesmusicmanagementgroup@gmail.com</a>
+    </p>
+  </main>
+
+  <footer>
+    <p class="copyright">© 2026 Decent To Amplitude · A Canales Music Management Group client · decenttoamplitude.com</p>
+  </footer>
+
+<script>
+  document.getElementById('bookForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var email = document.getElementById('f-email').value.trim();
+    var type = document.getElementById('f-type').value;
+    var date = document.getElementById('f-date').value;
+    var venue = document.getElementById('f-venue').value.trim();
+    var msg = document.getElementById('f-msg').value.trim();
+    var subject = 'Decent To Amplitude — ' + type + ' from ' + name;
+    var body = 'Name: ' + name + '\nEmail: ' + email + '\nInquiry type: ' + type +
+      '\nEvent date: ' + (date || 'not set yet') + '\nLocation / venue: ' + (venue || '—') +
+      '\n\n' + msg;
+    window.location.href = 'mailto:canalesmusicmanagementgroup@gmail.com?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>
